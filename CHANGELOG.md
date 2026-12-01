@@ -1,5 +1,12 @@
 # Changelog
 
+## [2026.12.0](https://github.com/inclusive-design/financial-inclusion.ca/compare/v2026.11.0...v2026.12.0) (2026-12-01)
+
+
+### Miscellaneous Chores
+
+* **release:** bump version ([eb32d73](https://github.com/inclusive-design/financial-inclusion.ca/commit/eb32d73e86e6fcad8e3d930a127e2a357f106b57))
+
 ## [2026.11.0](https://github.com/inclusive-design/financial-inclusion.ca/compare/v2026.10.2...v2026.11.0) (2026-11-09)
 
 
