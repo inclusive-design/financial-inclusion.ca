@@ -96,7 +96,7 @@ collections:
       structure: multiple_folders
       omit_default_locale_from_file_path: true
     folder: src/collections/events
-    slug: "{{fields._slug | localize}}"
+    slug: { editable: true, i18n: true }
     preview_path: '/events-and-activities/{{slug}}/'
     extension: md
     create: true
