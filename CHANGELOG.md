@@ -1,5 +1,18 @@
 # Changelog
 
+## [2027.1.0](https://github.com/inclusive-design/financial-inclusion.ca/compare/v2026.11.0...v2027.1.0) (2027-01-01)
+
+
+### Bug Fixes
+
+* updating the admin config to address changes in the sveltia API ([#96](https://github.com/inclusive-design/financial-inclusion.ca/issues/96)) ([31c44ec](https://github.com/inclusive-design/financial-inclusion.ca/commit/31c44ec7862630f2dbf572a0ca5ca1efa03a216a))
+
+
+### Miscellaneous Chores
+
+* **release:** bump version ([b253bb2](https://github.com/inclusive-design/financial-inclusion.ca/commit/b253bb2a1ec8735a0d638faf020a3d836bc82871))
+* **release:** bump version ([eb32d73](https://github.com/inclusive-design/financial-inclusion.ca/commit/eb32d73e86e6fcad8e3d930a127e2a357f106b57))
+
 ## [2026.11.0](https://github.com/inclusive-design/financial-inclusion.ca/compare/v2026.10.2...v2026.11.0) (2026-11-09)
 
 
